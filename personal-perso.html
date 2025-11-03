@@ -9,215 +9,223 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="perso-style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
 
 </head>
 
 <body>
 
-
-    <header>
-        <nav>
-            <div class="container-brand">
-                <a class="brand" href="#"> </a>
-                <div class="brand-badge">W</div>
-                <div class="brand-name">Winfred</div>
-            </div>
-
-            <div class="nav-links">
-                <ul>
-                    <li> <a href="#home">Home </a> </li>
-                    <li><a href="#about">About</a></li>
-                    <li> <a href="#process">Process </a> </li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                    <li> <a href="#services">Services </a> </li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-
-    </header>
-
-
-
-    <section class="about" id=about>
-        <div class="hero">
-            <h4>Hello I'm <br> Winfred Gyebi</h4>
-            <p>I am a Freelance UI / IX Desinger and Developer based in Accra, Ghana. I strive to build immersive,
-                responsive and beautiful web sites and applications. </p>
-            <button class="btn-about">Say Hello</button>
-        </div>
-        <div class="cards">
-            <div class="card-1">
-                <h2>15 yr</h2>
-                <p>Experience</p>
-            </div>
-            <div class="card-1">
-                <h2>250+ </h2>
-                <p>Projects Completed</p>
-            </div>
-            <div class="card-1">
-                <h2>60</h2>
-                <p>Happy Clients</p>
-            </div>
-        </div>
-
-        <div class="pict-section">
-            <img src="/assests/gyebi.jpeg" alt="my_picture ">
-        </div>
-
-
-
-    </section>
-
-    <section class="process" id=process>
-        <div class="process-ini">
-            <h3>Work Process</h3>
-            <p class="para-1">I’m a Full-Stack Developer and UI/UX Designer with a strong foundation in HTML, CSS, and
-                JavaScript. Most
-                of my interface designs are crafted to be responsive and intuitive with obvious benefits of being
-                aesthetic and functional.</p>
-
-            <p class="para-2">What sets me apart is my strategic use of AI tools to accelerate and enhance every stage
-                of the
-                development process—from rapid prototyping and code generation to content optimization and UI testing.
-            </p>
-
-        </div>
-
-        <div class="process-grid">
-            <div class="actual-grid">
-                <div class="process-card card-left">
-                    <div class="icon-box"><i class="fas fa-calendar-alt"></i></div>
-                    <h3>1. Research</h3>
-                    <p>We begin by understanding your goals, audience, and challenges through thorough data gathering
-                        and analysis.</p>
+    <div class="page-wrapper"></div>
+        <header>
+            <nav>
+                <div class="container-brand">
+                    <a class="brand" href="#"> </a>
+                    <div class="brand-badge">W</div>
+                    <div class="brand-name">Winfred</div>
                 </div>
 
-                <div class="process-card card-right">
-                    <div class="icon-box"><i class="fas fa-chart-line"></i></div>
-                    <h3>2. Analyze</h3>
-                    <p>Insights from research are examined to identify patterns, define strategies, and outline the most
-                        effective project direction.</p>
+                <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+                <div id="nav-links" class="nav-links">
+                    <ul>
+                        <li><a href="#home">Home </a> </li>
+                        <li><a href="#about">About</a></li>
+                        <li> <a href="#process">Process </a> </li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li> <a href="#services">Services </a> </li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
                 </div>
+            </nav>
 
-                <div class="process-card card-left">
-                    <div class="icon-box"><i class="fas fa-pencil-alt"></i></div>
-                    <h3>3. Design</h3>
-                    <p>Creative concepts are transformed into practical designs that balance user experience,
-                        functionality, and visual appeal.</p>
+        </header>
+
+        <section class="about" id=about>
+            <div class="hero">
+                <h4>Hello I'm <br> Winfred Gyebi</h4>
+                <p>I am a Freelance UI / IX Desinger and Developer based in Accra, Ghana. I strive to build immersive,
+                    responsive and beautiful web sites and applications. </p>
+                <button class="btn-about">Say Hello</button>
+            </div>
+            <div class="cards">
+                <div class="card-1">
+                    <h2>15 yr</h2>
+                    <p>Experience</p>
                 </div>
+                <div class="card-1">
+                    <h2>250+ </h2>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="card-1">
+                    <h2>60</h2>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
 
-                <div class="process-card card-right">
-                    <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
-                    <h3>4. Launch</h3>
-                    <p>Your project is tested, refined, and deployed with precision to ensure a smooth, impactful, and
-                        successful launch.</p>
+            <div class="pict-section">
+                <img src="/assests/gyebi.jpeg" alt="my_picture ">
+            </div>
+
+
+
+        </section>
+
+        <section class="process" id=process>
+            <div class="process-ini">
+                <h3>Work Process</h3>
+                <p class="para-1">I’m a Full-Stack Developer and UI/UX Designer with a strong foundation in HTML, CSS,
+                    and
+                    JavaScript. Most
+                    of my interface designs are crafted to be responsive and intuitive with obvious benefits of being
+                    aesthetic and functional.</p>
+
+                <p class="para-2">What sets me apart is my strategic use of AI tools to accelerate and enhance every
+                    stage
+                    of the
+                    development process—from rapid prototyping and code generation to content optimization and UI
+                    testing.
+                </p>
+
+            </div>
+
+            <div class="process-grid">
+                <div class="actual-grid">
+                    <div class="process-card card-left">
+                        <div class="icon-box"><i class="fas fa-calendar-alt"></i></div>
+                        <h3>1. Research</h3>
+                        <p>We begin by understanding your goals, audience, and challenges through thorough data
+                            gathering
+                            and analysis.</p>
+                    </div>
+
+                    <div class="process-card card-right">
+                        <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                        <h3>2. Analyze</h3>
+                        <p>Insights from research are examined to identify patterns, define strategies, and outline the
+                            most
+                            effective project direction.</p>
+                    </div>
+
+                    <div class="process-card card-left">
+                        <div class="icon-box"><i class="fas fa-pencil-alt"></i></div>
+                        <h3>3. Design</h3>
+                        <p>Creative concepts are transformed into practical designs that balance user experience,
+                            functionality, and visual appeal.</p>
+                    </div>
+
+                    <div class="process-card card-right">
+                        <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+                        <h3>4. Launch</h3>
+                        <p>Your project is tested, refined, and deployed with precision to ensure a smooth, impactful,
+                            and
+                            successful launch.</p>
+                    </div>
+
                 </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+        <section class="portfolio" id=portfolio>
+            <div class="port-text">
+                <h3>Portfolio</h3>
+                <p>This is where my background mixes web design <br>and android app development to produce functional
+                    and
+                    creative projects.</p>
+            </div>
+            <div class="cards-contain">
 
-    <section class="portfolio" id=portfolio>
-        <div class="port-text">
-            <h3>Portfolio</h3>
-            <p>This is where my background mixes web design <br>and android app development to produce functional and
-                creative projects.</p>
-        </div>
-        <div class="cards-contain">
-
-            <!-- 1️⃣ BirdFeathers App -->
-            <div class="card-porto-1">
-                <img src="https://images.unsplash.com/photo-1588597989061-b60ad0eefdbf?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="poultry_app">
-                <div class="text-box-1">
-                    <h3>BirdFeathers App</h3>
-                    <p>A smart poultry management system built with Kotlin and Firebase, tracking egg counts, feed, and
-                        flock analytics.</p>
+                <!-- 1️⃣ BirdFeathers App -->
+                <div class="card-porto-1">
+                    <img src="https://images.unsplash.com/photo-1588597989061-b60ad0eefdbf?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="poultry_app">
+                    <div class="text-box-1">
+                        <h3>BirdFeathers App</h3>
+                        <p>A smart poultry management system built with Kotlin and Firebase, tracking egg counts, feed,
+                            and
+                            flock analytics.</p>
+                    </div>
+                    <button class="btn">Case Study →</button>
                 </div>
-                <button class="btn">Case Study →</button>
+
+                <!-- 2️⃣ HandiMan AutoCare -->
+                <div class="card-porto-1">
+                    <img src="https://images.unsplash.com/photo-1681351622977-a8c4bccae50b?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="autocare_app">
+                    <div class="text-box-1">
+                        <h3>HandiMan AutoCare</h3>
+                        <p>An on-demand roadside assistance app offering towing, tire, and battery services with
+                            real-time
+                            Google Maps integration.</p>
+                    </div>
+                    <button class="btn">Case Study →</button>
+                </div>
+
+                <!-- 3️⃣ Personal Portfolio Website -->
+                <div class="card-porto-1">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=455&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="portfolio_website">
+                    <div class="text-box-1">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A responsive HTML/CSS portfolio showcasing my skills, process, and projects with smooth
+                            navigation and soft gradients.</p>
+                    </div>
+                    <button class="btn">Case Study →</button>
+                </div>
+
+                <!-- 4️⃣ Palm Nut Farming Project -->
+                <div class="card-porto-1">
+                    <img src="https://www.nairaland.com/attachments/6398600_palmoilproduce_jpeg98986fb66408e4c29d6e7f0e0d1760aa"
+                        alt="palm_nut_farm">
+                    <div class="text-box-1">
+                        <h3>Palm Nut Farming Partnership</h3>
+                        <p>A long-term agribusiness model combining investor funding and landowner equity for
+                            sustainable
+                            palm nut production.</p>
+                    </div>
+                    <button class="btn">Case Study →</button>
+                </div>
+
+                <!-- 5️⃣ Poultry Monitoring Systems -->
+                <div class="card-porto-1">
+                    <img src="https://plus.unsplash.com/premium_photo-1688678097473-2ce11d23e30c?q=80&w=670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="smart_poultry_monitor">
+                    <div class="text-box-1">
+                        <h3>Poultry Monitoring System</h3>
+                        <p>IoT and AI-based concept for monitoring flock activity, detecting motionless birds, and
+                            sending
+                            alerts to farmers.</p>
+                    </div>
+                    <button class="btn">Case Study →</button>
+                </div>
+
+                <!-- 6️⃣ Family Tree Web Project -->
+                <div class="card-porto-1">
+                    <img src="https://images.unsplash.com/photo-1739338333695-3f96926654f2?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="family_tree">
+                    <div class="text-box-1">
+                        <h3>Family Tree Web Project</h3>
+                        <p>An interactive HTML/CSS project that visually displays family lineage with plans for
+                            JavaScript-based dynamic expansion.</p>
+                    </div>
+                    <button class="btn">Case Study →</button>
+                </div>
+
             </div>
 
-            <!-- 2️⃣ HandiMan AutoCare -->
-            <div class="card-porto-1">
-                <img src="https://images.unsplash.com/photo-1681351622977-a8c4bccae50b?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="autocare_app">
-                <div class="text-box-1">
-                    <h3>HandiMan AutoCare</h3>
-                    <p>An on-demand roadside assistance app offering towing, tire, and battery services with real-time
-                        Google Maps integration.</p>
-                </div>
-                <button class="btn">Case Study →</button>
-            </div>
 
-            <!-- 3️⃣ Personal Portfolio Website -->
-            <div class="card-porto-1">
-                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=455&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="portfolio_website">
-                <div class="text-box-1">
-                    <h3>Personal Portfolio Website</h3>
-                    <p>A responsive HTML/CSS portfolio showcasing my skills, process, and projects with smooth
-                        navigation and soft gradients.</p>
-                </div>
-                <button class="btn">Case Study →</button>
-            </div>
+        </section>
 
-            <!-- 4️⃣ Palm Nut Farming Project -->
-            <div class="card-porto-1">
-                <img src="https://www.nairaland.com/attachments/6398600_palmoilproduce_jpeg98986fb66408e4c29d6e7f0e0d1760aa"
-                    alt="palm_nut_farm">
-                <div class="text-box-1">
-                    <h3>Palm Nut Farming Partnership</h3>
-                    <p>A long-term agribusiness model combining investor funding and landowner equity for sustainable
-                        palm nut production.</p>
-                </div>
-                <button class="btn">Case Study →</button>
-            </div>
-
-            <!-- 5️⃣ Poultry Monitoring Systems -->
-            <div class="card-porto-1">
-                <img src="https://plus.unsplash.com/premium_photo-1688678097473-2ce11d23e30c?q=80&w=670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="smart_poultry_monitor">
-                <div class="text-box-1">
-                    <h3>Poultry Monitoring System</h3>
-                    <p>IoT and AI-based concept for monitoring flock activity, detecting motionless birds, and sending
-                        alerts to farmers.</p>
-                </div>
-                <button class="btn">Case Study →</button>
-            </div>
-
-            <!-- 6️⃣ Family Tree Web Project -->
-            <div class="card-porto-1">
-                <img src="https://images.unsplash.com/photo-1739338333695-3f96926654f2?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="family_tree">
-                <div class="text-box-1">
-                    <h3>Family Tree Web Project</h3>
-                    <p>An interactive HTML/CSS project that visually displays family lineage with plans for
-                        JavaScript-based dynamic expansion.</p>
-                </div>
-                <button class="btn">Case Study →</button>
-            </div>
-
-        </div>
-
-
-        </div>
-    </section>
-
-    <section class="blog" id=blog>
+        <section class="blog" id=blog>
         <h3> Do You Have a Project Idea ? <br> Let's Discuss Your Project</h3>
         <p>Formulating and designing a client’s software development project typically follows<br> a structured,
             collaborative process that blends business goals, technical requirements, and customer needs.</p>
         <button class="blog-btn">Let's work together → </button>
 
-    </section>
+        </section>
 
-    <section class="blog-2">
+        <section class="blog-2">
         <div class="blog-text">
             <h3> Blog </h3>
             <p>My blogs are about topics like UI/UX design, fullstack development, bug fixes, or AI tools.<br> They
@@ -252,9 +260,9 @@
 
         </div>
 
-    </section>
+        </section>
 
-    <section class="services" id=services>
+        <section class="services" id=services>
         <div class="services-ini">
             <h3>What i do</h3>
             <p class="para-1"> I provide practical digital solutions — from mobile app development to custom web design
@@ -298,9 +306,9 @@
             </div>
         </div>
 
-    </section>
+        </section>
 
-    <section class="service-happy">
+        <section class="service-happy">
 
         <div class="service-text">
             <h3> Happy Clients </h3>
@@ -330,10 +338,10 @@
                 process simple. <br> We now reach more clients than ever before!” - Abigail Gyebi</p>
         </div>
 
-    </section>
+        </section>
 
 
-    <section class="contact" id=contact>
+        <section class="contact" id=contact>
         <div class="contact-card">
             <h3> Let's discuss your <span>Project</span> </h3>
             <p>“Winfred built a clean, efficient </p>
@@ -357,9 +365,9 @@
             <div class="address-card">
                 <i class="fas fa-phone-alt"></i>
                 <div>
-                <h4>Call Me Now:</h4>
-                <p>+1 332 323 0435</p>
-            </div>
+                    <h4>Call Me Now:</h4>
+                    <p>+1 332 323 0435</p>
+                </div>
             </div>
 
             <div class="brand-logos">
@@ -401,9 +409,10 @@
 
 
 
-    </section>
+        </section>
 
 
+    </div>
 
 
     <footer>
@@ -411,7 +420,12 @@
     </footer>
 
 
-
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("nav-links");
+            menu.classList.toggle("active");
+        }
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
