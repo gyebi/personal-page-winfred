@@ -7,9 +7,7 @@
 
 html, 
 body{
-
-    width:100vw;
-    min-height:100vh;
+    width: 1200px;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     display:flex;
     flex-direction: column;
@@ -17,7 +15,6 @@ body{
     background: linear-gradient(to left, #F2D2FB, #EFF9F6);
    
 }
-
 
 header{
     display: flex;
@@ -40,6 +37,7 @@ nav{
   align-items: center;
 
 }
+
 
 .container-brand{
     margin-left: 5%;
@@ -72,6 +70,15 @@ nav{
 
 }
 
+
+.nav-links.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white; /* optional */
+  padding: 1rem;
+}
+
 .nav-links{
 
     display: flex;
@@ -82,16 +89,14 @@ nav{
  .nav-links ul {
   list-style: none;
   display: flex;
-  justify-content: space-around;
-  gap: 3.0rem;
+  gap: 2.0rem;
 }
 
 .nav-links a {
   text-decoration: none;
-  font-weight: 500;
-  padding-bottom: 2px;
+  font-weight: 600;
   color:#A53DFF;
-  font-size:3.2rem;
+  font-size:2.8rem;
 }
 
 /* Hover and active effects */
@@ -99,6 +104,14 @@ nav{
 .nav-links a.active {
   border-bottom: 2px solid #A53DFF;
 }
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
 
 .about{
 
@@ -345,21 +358,6 @@ nav{
   transform: translateY(20px);
 }
 
-/* === Responsive layout === */
-@media (max-width: 768px) {
-  .actual-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .card-left, .card-right {
-    transform: none;
-  }
-
-  .icon-box {
-    margin: 0 auto 1rem auto;
-  }
-}
 
 
 .portfolio{
@@ -950,4 +948,33 @@ nav{
 
 
 
+/* === Responsive layout === */
+@media (max-width: 768px) {
+  .actual-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .card-left, .card-right {
+    transform: none;
+  }
+
+  .icon-box {
+    margin: 0 auto 1rem auto;
+  }
+}
+
+
+/* === Responsive layout to show hamburger menu  === */
+@media (max-width: 798px) {
+
+   
+     
+  
+
+
+
+ 
+
+}
 
